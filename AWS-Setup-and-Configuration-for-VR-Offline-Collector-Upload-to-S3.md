@@ -6,7 +6,10 @@ As mentioned in the README, the Velociraptor Offline Collector can be configured
 2. Install the AWS PowerShell module and authenticate to your AWS tenant
 3. Create/modify the setup script
 4. Create and stage a "generic" Velociraptor Offline Collector
-5. 
+5. Create and stage a generic YAML file for IAM S3 inline policy
+6. Run the script (creates an IAM User with inline policy and access keys, creates a "folder" in an S3 bucket, creates custom VR Offline Collector)
+
+ 
 
 
 
