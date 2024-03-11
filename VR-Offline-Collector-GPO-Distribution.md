@@ -38,3 +38,10 @@ After you've created the collector and staged it in a file share where all targe
 16.	Close the Group Policy Management Editor window. In the Group Policy Management console, right-click the desired “OU” (Organizational Unit), “Link an Existing GPO,” then select the GPO, e.g. “Triage-Collector-Deployment,” and click “Ok”
 17.	Right click the linked GPO, e.g. “Triage-Collector-Deployment,” then select “Enforced”
 18.	The Group Policy is now enabled and active. Clients in the linked OU’s will run the “Triage Collector” at the next group policy refresh, which occurs approximately every 90-120 min. Alternatively, Clients can be forced to update and run immediately by executing “gpupdate” in a command shell on the client: “gpupdate /force”
+
+NOTES:
+* Make sure you create a collector that is not configured to "prompt" for collector execution completion
+* You'll want to thoroughly test your collector before wide distribution through GPO!
+* Confirm that all targets have access to the "upload" (collector output) location, eg your "S3" bucket
+* Generally collector output (ZIP file) is around 150-300 MB per endpoint
+* Link GPO to OU's incrementally to avoid saturating network bandwidth based on average ZIP-file upload
