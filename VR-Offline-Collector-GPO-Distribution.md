@@ -1,4 +1,4 @@
-The following is an outline of the process to deploy a Velociraptor Offline Collector to Active Directory domain-joined, Windows endpoints via Group Policy Object (GPO). This works nicely with a Collector configured for automatic upload to S3 (or similar), see LINK for details on Collector Creation w/S3 Config. 
+The following is an outline of the process to deploy a Velociraptor Offline Collector to Active Directory domain-joined, Windows endpoints via Group Policy Object (GPO). This works nicely with a Collector configured for automatic upload to S3 (or similar), see [VR-Offline-Collector-Creation](https://github.com/secure-cake/rapid-endpoint-investigations?tab=readme-ov-file#velociraptor-offline-collector-configuration) for details on Collector Creation w/S3 Config. 
 
 ### High-level steps:
 1. Create a collector
@@ -9,7 +9,7 @@ The following is an outline of the process to deploy a Velociraptor Offline Coll
 _NOTE_: WMI Filtering can be used to target specific Windows endpoints within a linked OU. Will update with details!
 
 ### Deployment File Share:
-After creating a collector (link), you'll need to copy/paste it to a location that all "Domain Computers" have "read" permissions to access. If you are using GPO for software deployment, you likely already have a File Share configured with these permissions. If not, you can create one as below: 
+After creating a collector ([VR-Offline-Collector-Creation](https://github.com/secure-cake/rapid-endpoint-investigations?tab=readme-ov-file#velociraptor-offline-collector-configuration)), you'll need to copy/paste it to a location that all "Domain Computers" have "read" permissions to access. If you are using GPO for software deployment, you likely already have a File Share configured with these permissions. If not, you can create one as below: 
 
 1.	On an Active Directory Domain Controller (or other File Server), in File Explorer create a new folder named "Deployment" under the C:\ drive or another Data Volume
 2.	Right click the “Deployment” folder and select Properties\Sharing\Share
