@@ -28,4 +28,4 @@ The "offline" collector is not SIGNED, so you may see a "Defender SmartScreen" p
 
 ## Output:
 Output should look something like the below! I filtered out ".json" files because they are very noisy! Since we see the collector exe I just created, it appears to be working:
-![https://github.com/secure-cake/rapid-endpoint-investigations/blob/main/vr-win-exe-hash-screenshot.jpg](vr-win-exe-writeable-dirs-hash-output)
+[[https://github.com/secure-cake/rapid-endpoint-investigations/blob/main/vr-win-exe-hash-screenshot.jpg|alt=vr-win-exe-writeable-dirs-hash-output]]
