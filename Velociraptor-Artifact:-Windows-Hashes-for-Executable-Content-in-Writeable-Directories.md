@@ -15,6 +15,9 @@ To create this artifact, launch Velociraptor with gui, go to "View Artifacts," c
 
 You can easily customize the file extensions for your use case by editing the list: {$_.extension -in ".exe",".bat",".yourcustomextension"}
 
-There is an option in the "Configurable Options" for the artifact to set the "DaysSinceModified" (default: 5) or you can edit that within the artifact itself. 
+There is an option in the "Configure Parameters" for the artifact to set the "DaysSinceModified" (default: 5) or you can edit that within the artifact itself. 
 
-You can also easily change the "name:" to any other description that makes sense to you!
+You can also easily change the "name:" to any other description that makes sense to you! You'll find it under "Client Artifacts" in VR.
+
+## Testing:
+You can easily test this by creating an "offline" collector and executing on a test system. See "workflow/details" here: [Rapid-Triage-Workflow](https://github.com/secure-cake/rapid-endpoint-investigations)
