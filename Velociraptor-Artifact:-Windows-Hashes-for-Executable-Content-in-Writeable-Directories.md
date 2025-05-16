@@ -25,3 +25,6 @@ You can easily test this by creating an "offline" collector and executing on a t
 
 ## IMPORTANT: 
 The "offline" collector is not SIGNED, so you may see a "Defender SmartScreen" pop-up or it may be blocked by other mechanisms in your environment. If you have a code-signing cert, you can sign the collector to overcome this obstacle. 
+
+## Output:
+Output should look something like the below! I filtered out ".json" files because they are very noisy! Since we see the collector exe I just created, it appears to be working:
