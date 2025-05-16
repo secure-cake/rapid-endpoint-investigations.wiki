@@ -29,3 +29,6 @@ The "offline" collector is not SIGNED, so you may see a "Defender SmartScreen" p
 ## Output:
 Output should look something like the below! I filtered out ".json" files because they are very noisy! Since we see the collector exe I just created, it appears to be working:
 [[https://github.com/secure-cake/rapid-endpoint-investigations/blob/main/vr-win-exe-hash-screenshot.jpg|alt=vr-win-exe-writeable-dirs-hash-output]]
+
+## Final Note:
+You can sort, filter, dedup, compare to a "known good" list of hashes from a standard Windows image...then feed a shortened list to the Virus Total API for free, just as an example/option...[vt-api-on-a-budget](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/Using-the-VirusTotal-API-on-a-Budget)
