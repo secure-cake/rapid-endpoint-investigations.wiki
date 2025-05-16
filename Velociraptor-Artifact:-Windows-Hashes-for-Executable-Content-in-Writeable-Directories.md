@@ -1,4 +1,4 @@
-# Windows - Hashes for Recently Modified Executable Files in User-Writable Dirs:
+## Windows - Hashes for Recently Modified Executable Files in User-Writable Dirs:
 It's really difficult to come up with a succinct, accurate description for this artifact! 
 
 ## Use Case:
