@@ -2,7 +2,7 @@
 It's really difficult to come up with a succinct, accurate description for this artifact! 
 
 ## Use Case:
-Most malware writes and executes to directories accessible to a "standard" user, often "AppData" subdirectories. So, I wanted a specific artifact that listed all "executable" content created in common, standard-user writeable directories (AppData and ProgramData), created within the context ("modified within the past n days") of an investigation, including SHA1 hash value. 
+Most malware writes and executes to directories accessible to a "standard" user, often "User" and "AppData" subdirectories. So, I wanted a specific artifact that listed all "executable" content created in common, standard-user writeable directories (User and ProgramData), created within the context ("modified within the past n days") of an investigation, including SHA1 hash value. 
 
 ## Perfectly Flawed: 
 As usual, I'm working toward "good enough," as opposed to "perfect." If this fits your "use case," then test thoroughly, and hopefully you'll find this helpful. 
@@ -21,3 +21,7 @@ You can also easily change the "name:" to any other description that makes sense
 
 ## Testing:
 You can easily test this by creating an "offline" collector and executing on a test system. See "workflow/details" here: [Rapid-Triage-Workflow](https://github.com/secure-cake/rapid-endpoint-investigations)
+
+
+## IMPORTANT: 
+The "offline" collector is not SIGNED, so you may see a "Defender SmartScreen" pop-up or it may be blocked by other mechanisms in your environment. If you have a code-signing cert, you can sign the collector to overcome this obstacle. 
