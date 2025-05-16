@@ -11,8 +11,10 @@ As usual, I'm working toward "good enough," as opposed to "perfect." If this fit
 This leverages PowerShell on the "target" host and, because of the potentially large number of files listed and hashed, IF YOU HAVE POWERSHELL TRANSCRIPT ENABLED (it is not enabled by default), you'll get verbose PowerShell transcript EVTX log entries, which may cause log rollover and loss of PowerShell transcript logging. Did I mention you should test this and make sure it works for you, in your specific "use case???"
 
 ## How-To:
-To create this artifact, launch Velociraptor with gui, go to "View Artifacts," click the "+" symbol to "Add an artifact," replace the content in the "Create a new artifact" dialog with the "Windows.Hash.Executable.Files" artifact (link here), and click "Save." That's it! 
+To create this artifact, launch Velociraptor with gui, go to "View Artifacts," click the "+" symbol to "Add an artifact," replace the content in the "Create a new artifact" dialog with the "Windows.Hash.Executable.Files" artifact ([vr-artifact-win-hash-executables](https://github.com/secure-cake/rapid-endpoint-investigations/blob/main/vr-win-hash-executables-artifact)), and click "Save." That's it! 
 
 You can easily customize the file extensions for your use case by editing the list: {$_.extension -in ".exe",".bat",".yourcustomextension"}
 
 There is an option in the "Configurable Options" for the artifact to set the "DaysSinceModified" (default: 5) or you can edit that within the artifact itself. 
+
+You can also easily change the "name:" to any other description that makes sense to you!
