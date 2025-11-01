@@ -20,7 +20,7 @@ There is an option in the "Configure Parameters" for the artifact to set the "Da
 You can also easily change the "name:" to any other description that makes sense to you! You'll find it under "Client Artifacts" in VR.
 
 ## Testing:
-You can easily test this by creating an "offline" collector and executing on a test system. See "workflow/details" here: [Rapid-Triage-Workflow](https://github.com/secure-cake/rapid-endpoint-investigations)
+You can easily test this by creating an "offline" collector and executing on a test system. See "workflow/details" here: [Rapid-Triage-Workflow](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/Rapid-Endpoint-Investigations-%E2%80%90-Wiki-Home)
 
 
 ## IMPORTANT: 
