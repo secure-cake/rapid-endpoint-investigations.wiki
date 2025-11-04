@@ -25,15 +25,15 @@ Executables for KAPE Modules (download and copy to KAPE\Modules\bin\):
   -  NirSoft Browser Downloads View: https://www.nirsoft.net/utils/web_browser_downloads_view.html (SAVE TO: ..KAPE\modules\bin\browserdownloadsview.exe)
   -  ObsidianForensics Hindsight: https://github.com/obsidianforensics/hindsight (SAVE TO: ..KAPE\modules\bin\hindsight.exe)
   -  Hayabusa: https://github.com/Yamato-Security/hayabusa/releases (Install/Unzip Hayabusa, then COPY all of the installation-directory contents to a "hayabusa" directory AND rename the hayabusa-2.x.x-win-x64.exe to "hayabusa.exe": ..KAPE\modules\bin\hayabusa\)
-  -  NOTE: You will need to run the !!ToolSync module (now included in the rapid triage script) or launch Gkape and click the "sync with github" button at the bottom before running the script!
+
+NOTE: You will need to run the !!ToolSync module (now included in the rapid triage script) or launch Gkape and click the "sync with github" button at the bottom before running the script!
 
 "Invoke-KAPE" PowerShell Script (download and copy to the root of your KAPE directory, e.g. C:\Tools\KAPE)
 -  Invoke-KAPE: https://github.com/swisscom/Invoke-Forensics/blob/main/Invoke-Kape.ps1
   
 Custom EvtxECmd Module:
 
-NOTE: I originally failed to alter the module ID and have updated the !EvtxECmd-Triage.mkape module in this repo to address that issue!
-  -  Download !EvtxECmd.mkape from this repo, save to your KAPE\Modules\!Local directory
+  -  Download !EvtxECmd.mkape from this repo, save to your KAPE\Modules\\!Local directory
 
 Documentation References:
  - Velociraptor: https://docs.velociraptor.app/blog/2025/2025-08-30-release-notes-0.75/
