@@ -2,18 +2,6 @@
 
 Welcome to the rapid-endpoint-investigations wiki, clearly (and perpetually!) a work in progress! Keep scrolling for the general workflow or click a specific topic link below: 
 
- - [VR Offline Collector with CatScale for Linux](https://github.com/secure-cake/malware-investigations/wiki/Velociraptor-Offline-Collector-with-CatScale-for-Linux)
-
- - [REI Workflow - AWS Setup & Config for Offline Collector Upload](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/AWS-Setup-and-Configuration-for-VR-Offline-Collector-Upload-to-S3)
-
- - [Using the VT API on a Budget](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/Using-the-VirusTotal-API-on-a-Budget)
-
- - [VR Artifact: Windows Hashes for Executable Content in World-Writable Dirs](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/Velociraptor-Artifact:-Windows-Hashes-for-Executable-Content-in-Writeable-Directories)
-
- - [VR Offline Collector GPO Deployment](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/VR-Offline-Collector-GPO-Distribution)
-
-***
-
 This repo contains scripts and notes for performing rapid Windows/Linux endpoint "tactical triage" and investigations with Velociraptor, UAC, PowerShell and KAPE. 
 
 First, acquire and stage the tooling: 
