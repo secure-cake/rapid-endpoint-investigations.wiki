@@ -1,4 +1,4 @@
-[CONTINUING from Wiki Page 1](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/Rapid-Endpoint-Investigations-Wiki-Home)    
+[CONTINUING from Wiki Page 1](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/REI-Wiki-Part-1:-Intro)    
 
 ---------------
 ## High-Level Workflow Steps
