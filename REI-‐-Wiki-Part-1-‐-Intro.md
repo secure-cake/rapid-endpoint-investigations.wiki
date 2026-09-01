@@ -32,3 +32,4 @@ Other Requirements:
  - S3 with user/IAM policies, if desired for Velociraptor Offline Collector Upload (notes coming soon!)
  - Microsoft Excel (OpenOffice/LibreOffice Calc can be used for Analysis, but the scripted/consolidated output requires the Excel executable.)
 
+[CONTINUED on Wiki Page 2 - Workflow](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/REI-%E2%80%90-Wiki-Part-2-%E2%80%90-Workflow)
