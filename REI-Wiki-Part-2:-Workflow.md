@@ -18,5 +18,5 @@ NOTE: See the "Incident Response Capabilities Matrix Model" for more details - h
 
 ***
 
-[CONTINUED on Wiki Page 3](hhttps://github.com/secure-cake/rapid-endpoint-investigations/wiki/REI-Wiki-Part-3:-Configuration-and-Execution)
+[CONTINUED on Wiki Page 3](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/REI-Wiki-Part-3:-Configuration-and-Execution)
 
