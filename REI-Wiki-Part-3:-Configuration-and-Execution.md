@@ -1,3 +1,5 @@
+[CONTINUING from Wiki Page 2](https://github.com/secure-cake/rapid-endpoint-investigations/wiki/REI-Wiki-Part-2:-Workflow)   
+
 ## Velociraptor Offline Collector Configuration
 Download and execute current, stable version of Velociraptor (see link above for download and documentation): 
 >velociraptor-v0.75.4-windows-amd64.exe gui
